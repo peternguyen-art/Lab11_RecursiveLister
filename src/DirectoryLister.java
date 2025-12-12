@@ -8,6 +8,7 @@ import static java.lang.System.exit;
 
 public class DirectoryLister extends JFrame {
     private JPanel mainPnl;
+    private JPanel contentPnl;
     private JPanel btnPnl;
     private JButton startBtn;
     private JButton exitBtn;
@@ -28,7 +29,6 @@ public class DirectoryLister extends JFrame {
         mainPnl.add(scrollPane, BorderLayout.CENTER);
 
         createButtonPnl();
-        mainPnl.add(btnPnl);
         mainPnl.add(btnPnl, BorderLayout.SOUTH);
 
         add(mainPnl);
